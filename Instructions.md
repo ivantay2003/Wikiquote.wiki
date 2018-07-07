@@ -1,9 +1,12 @@
 **Download the files**
 
 **To use**
- python3 ReadWikiQuote.py "name"
+
+python3 ReadWikiQuote.py "name"
+
 example
- python3 ReadWikiQuote.py "Mahatma Gandhi"
+ 
+python3 ReadWikiQuote.py "Mahatma Gandhi"
 
 Results:
 Checking name :Mahatma Gandhi
